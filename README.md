@@ -1,16 +1,26 @@
-## Hi there 👋
+<p align="center"><img src="assets/banner.svg" alt="Keerthiga, ECE student, C, C++, Python" width="100%"></p>
 
-<!--
-**keerthigaguru/keerthigaguru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔌 Power On
 
-Here are some ideas to get you started:
+Hi, I'm **Keerthiga**, an ECE student.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📋 Datasheet
+
+- 💻 I know **C, C++ and Python**
+- 🌱 Currently learning and practising
+- 🚀 Eager to learn new things
+- 🎯 Building skills one step at a time
+
+## 🧰 Components
+
+![C](https://img.shields.io/badge/C-07141c?style=for-the-badge&logo=c&logoColor=2ee6a6)
+![C++](https://img.shields.io/badge/C++-07141c?style=for-the-badge&logo=cplusplus&logoColor=2ee6a6)
+![Python](https://img.shields.io/badge/Python-07141c?style=for-the-badge&logo=python&logoColor=2ee6a6)
+
+## 📈 Signal Path
+
+<p align="center"><img src="assets/journey.svg" alt="My learning journey" width="100%"></p>
+
+## 📡 Output Port
+
+Open to learning and collaborating. Let's connect!
